@@ -15,7 +15,7 @@
 ### 📂 [`Pedro Robot`](https://github.com/almtzr/PedroRobot)
 > 💻 Firmware — Arduino source code and library to program and control the Pedro robot.
 
-### 📂 [`Pedro STEM`](https://github.com/almtzr/PedroSTEM)
+### 📂 [`Pedro STEM Lessons`](https://github.com/almtzr/PedroSTEM)
 > 🎓 Education — STEM lessons, activities, and teaching material using the Pedro robot for schools.
 
 ---
