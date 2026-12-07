@@ -1,16 +1,10 @@
-# Complete all 10 Pedro STEM Lessons, collect every Pedro Badge, and become an official PEDRO MAKER! 🏆
+# Complete all 10 Pedro STEM Lessons, collect every Pedro Badge, and become an official Pedro Expert! 🏆
 
-![Pedro Robot Cover](https://github.com/almtzr/PedroSTEMLessons/blob/main/img/pedro_passport.png)
-
-**Pedro** is an open source, OSHWA-certified programmable robot designed for learning, tinkering, and fun! Built for education, experimentation, and creative robotics, Pedro is modular, 3D-printable, and completely hackable — perfect for classrooms, workshops, and makerspaces.
-
-Pedro combines the power of C++, Arduino, wireless modules (NRF24L01, HC-05, WiFi), and a friendly IHM desktop app to bring hands-on robotics to everyone.
+![Pedro Robot Cover](https://github.com/almtzr/PedroSTEMLessons/blob/main/img/pedro_certificate.png)
 
 ---
 
 ## 🚀 Pedro Project Repositories
-
-🔧 Each Pedro repository serves a specific role in the ecosystem:
 
 ### 📂 [`Pedro`](https://github.com/almtzr/Pedro)
 > 🖨️ 3D printing resources — STL files and assembly instructions for building the Pedro robot chassis.
