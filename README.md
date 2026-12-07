@@ -8,7 +8,7 @@
 
 ---
 
-## 🚀 Pedro Project Repositories
+## 🚀 The Pedro Universe
 
 ### 📂 [`Pedro`](https://github.com/almtzr/Pedro)
 > 🖨️ 3D printing resources — STL files and assembly instructions for building the Pedro robot chassis.
