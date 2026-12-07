@@ -2,7 +2,7 @@
 
 ## 1. Complete all 10 Pedro STEM Lessons
 ## 2. Collect every Pedro Badge
-## 3. Earn your Pedro Expert Certificat 🏆
+## 3. Earn your Pedro Expert Certificate 🏆
 
 ![Pedro Robot Cover](https://github.com/almtzr/PedroSTEMLessons/blob/main/img/pedro_certificate.png)
 
@@ -10,7 +10,7 @@
 
 ## 🚀 The Pedro Universe
 
-### 📂 [`Pedro`](https://github.com/almtzr/Pedro)
+### 📂 [`Pedro 3D Files`](https://github.com/almtzr/Pedro)
 > 🖨️ 3D printing resources — STL files and assembly instructions for building the Pedro robot chassis.
 
 ### 📂 [`Pedro Board`](https://github.com/almtzr/PedroBoard)
