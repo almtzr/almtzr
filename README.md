@@ -1,4 +1,8 @@
-# Complete all 10 Pedro STEM Lessons, collect every Pedro Badge, and become an official Pedro Expert! 🏆
+#  Explore Robotics with Pedro.
+
+## 1. Complete all 10 Pedro STEM Lessons
+## 2. Collect every Pedro Badge
+## 3. Earn your Pedro Expert Certificat 🏆
 
 ![Pedro Robot Cover](https://github.com/almtzr/PedroSTEMLessons/blob/main/img/pedro_certificate.png)
 
